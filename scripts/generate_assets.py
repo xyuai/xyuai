@@ -271,14 +271,14 @@ def render_hero(mode: str, t: dict) -> str:
     <tspan fill="{t["term_str1"]}">"Rust CLI &amp; TUI"</tspan>
   </text>
   <text x="570" y="131" font-family="{MONO}" font-size="11.5">
-    <tspan fill="{t["term_key"]}">oss</tspan>
+    <tspan fill="{t["term_key"]}">main</tspan>
     <tspan x="622" fill="{t["term_eq"]}">= </tspan>
-    <tspan fill="{t["term_str2"]}">"CodeWhale (9 PRs)"</tspan>
+    <tspan fill="{t["term_str2"]}">"mimo-voice (MCP)"</tspan>
   </text>
   <text x="570" y="153" font-family="{MONO}" font-size="11.5">
-    <tspan fill="{t["term_key"]}">repo</tspan>
+    <tspan fill="{t["term_key"]}">tui</tspan>
     <tspan x="622" fill="{t["term_eq"]}">= </tspan>
-    <tspan fill="{t["term_str1"]}">"mimo-voice (MCP)"</tspan>
+    <tspan fill="{t["term_str1"]}">"XiaomiMiMo-TUI"</tspan>
   </text>
   <text x="570" y="175" font-family="{MONO}" font-size="11.5">
     <tspan fill="{t["term_key"]}">style</tspan>

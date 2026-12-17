@@ -116,14 +116,14 @@
     <tspan fill="#FF99CC">"Rust CLI &amp; TUI"</tspan>
   </text>
   <text x="570" y="131" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
-    <tspan fill="#C4B5FD">oss</tspan>
+    <tspan fill="#C4B5FD">main</tspan>
     <tspan x="622" fill="#6F6691">= </tspan>
-    <tspan fill="#67E8F9">"CodeWhale (9 PRs)"</tspan>
+    <tspan fill="#67E8F9">"mimo-voice (MCP)"</tspan>
   </text>
   <text x="570" y="153" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
-    <tspan fill="#C4B5FD">repo</tspan>
+    <tspan fill="#C4B5FD">tui</tspan>
     <tspan x="622" fill="#6F6691">= </tspan>
-    <tspan fill="#FF99CC">"mimo-voice (MCP)"</tspan>
+    <tspan fill="#FF99CC">"XiaomiMiMo-TUI"</tspan>
   </text>
   <text x="570" y="175" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
     <tspan fill="#C4B5FD">style</tspan>
