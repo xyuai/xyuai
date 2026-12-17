@@ -438,7 +438,7 @@ def main() -> None:
                 ("Rust 1.88+", 78, "sky"),
                 ("SRT Mix", 70, "pink"),
                 ("MCP Server", 90, "lav"),
-                ("v0.2.0", 60, "sky"),
+                ("v0.2.1", 60, "sky"),
             ],
             ribbon_start=t["title_end"],
             ribbon_end=t["title_mid"],
