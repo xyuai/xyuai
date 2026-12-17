@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 22" width="880" height="22" role="img" aria-label="Section Divider">
+  <defs>
+    <linearGradient id="dl-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F48FB8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F48FB8" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="dr-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56C2F6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#56C2F6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ds-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F48FB8"/>
+      <stop offset="100%" stop-color="#56C2F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="10.4" width="392" height="1.2" rx="0.6" fill="url(#dl-light)"/>
+  <circle cx="424" cy="11" r="2" fill="#F48FB8" opacity="0.8"/>
+  <path d="M 440 3.5 Q 440.84 10.16 447.5 11 Q 440.84 11.84 440 18.5 Q 439.16 11.84 432.5 11 Q 439.16 10.16 440 3.5 Z" fill="url(#ds-light)"/>
+  <circle cx="456" cy="11" r="2" fill="#56C2F6" opacity="0.8"/>
+  <rect x="468" y="10.4" width="392" height="1.2" rx="0.6" fill="url(#dr-light)"/>
+</svg>

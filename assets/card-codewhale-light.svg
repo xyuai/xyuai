@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 192" width="432" height="192" role="img" aria-label="codewhale-hq / Codewhale">
+  <defs>
+    <linearGradient id="cbg-cw-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F9FAFF"/>
+    </linearGradient>
+    <linearGradient id="cbd-cw-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5B8D8"/>
+      <stop offset="100%" stop-color="#93DCFB"/>
+    </linearGradient>
+    <linearGradient id="rib-cw-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E04F94"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <radialGradient id="cglow-cw-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cclip-cw-light">
+      <rect x="1" y="1" width="430" height="190" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cclip-cw-light)">
+    <rect x="1" y="1" width="430" height="190" rx="16" fill="url(#cbg-cw-light)"/>
+    <circle cx="388" cy="172" r="115" fill="url(#cglow-cw-light)"/>
+    <rect x="0" y="0" width="432" height="3.5" fill="url(#rib-cw-light)"/>
+    <path d="M 404 151 Q 404.784 157.216 411 158 Q 404.784 158.784 404 165 Q 403.216 158.784 397 158 Q 403.216 157.216 404 151 Z" fill="#EC6BA8"/>
+    <path d="M 389 166 Q 389.448 169.552 393 170 Q 389.448 170.448 389 174 Q 388.552 170.448 385 170 Q 388.552 169.552 389 166 Z" fill="#38BDF8"/>
+  </g>
+  <rect x="1" y="1" width="430" height="190" rx="16" fill="none" stroke="url(#cbd-cw-light)" stroke-width="1.3"/>
+
+  <g><rect x="22" y="22" width="194" height="23" rx="11.5" fill="#FCE7F3" stroke="#F8BBD8" stroke-width="1"/><text x="119.0" y="37.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#C93D7E">✦ OSS CONTRIBUTION · 开源贡献</text></g>
+  <g><rect x="342" y="22" width="68" height="23" rx="11.5" fill="#E0F4FE" stroke="#A5DCFA" stroke-width="1"/><text x="376.0" y="37.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#0B7DB8">★ 41k+</text></g>
+
+  <text x="22" y="79" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#261E36">codewhale-hq / Codewhale</text>
+  <text x="22" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="500" fill="#534868">9 PRs landed in v0.8.50–v0.9.0 (harvested &amp; co-authored)</text>
+  <text x="22" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.8" font-weight="400" fill="#7C7094">多模态 /attach · MiMo Token Plan &amp; 语音 · 配置迁移与 TUI 修复</text>
+
+  <g><rect x="22" y="146" width="156" height="24" rx="12.0" fill="#FCE7F3" stroke="#F8BBD8" stroke-width="1"/><text x="100.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#C93D7E">README Credited v0.8.53</text></g>
+  <g><rect x="186" y="146" width="118" height="24" rx="12.0" fill="#EFEAFF" stroke="#D3C4FC" stroke-width="1"/><text x="245.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#6D4FD1">Co-authored PRs</text></g>
+  <g><rect x="312" y="146" width="52" height="24" rx="12.0" fill="#E0F4FE" stroke="#A5DCFA" stroke-width="1"/><text x="338.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#0B7DB8">Rust</text></g>
+</svg>
