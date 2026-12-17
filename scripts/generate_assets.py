@@ -278,7 +278,7 @@ def render_hero(mode: str, t: dict) -> str:
   <text x="570" y="153" font-family="{MONO}" font-size="11.5">
     <tspan fill="{t["term_key"]}">repo</tspan>
     <tspan x="622" fill="{t["term_eq"]}">= </tspan>
-    <tspan fill="{t["term_str1"]}">"XiaomiMiMo-TUI"</tspan>
+    <tspan fill="{t["term_str1"]}">"mimo-voice (MCP)"</tspan>
   </text>
   <text x="570" y="175" font-family="{MONO}" font-size="11.5">
     <tspan fill="{t["term_key"]}">style</tspan>
@@ -420,6 +420,30 @@ def main() -> None:
             ribbon_end=t["title_end"],
         )
         (OUT_DIR / f"card-codewhale-{mode}.svg").write_text(cw_svg, encoding="utf-8")
+
+        voice_svg = render_card(
+            mode=mode,
+            t=t,
+            card_id="voice",
+            eyebrow="✦ ACTIVE PROJECT · 最新原创",
+            eyebrow_w=186,
+            eyebrow_style="sky",
+            badge_text="CLI + MCP",
+            badge_w=82,
+            badge_style="lav",
+            title="xyuai / mimo-voice",
+            desc_en="Rust single-binary CLI &amp; stdio MCP server for MiMo-V2.5 Audio",
+            desc_zh="TTS 合成 · 声音设计 &amp; 克隆 · ASR 识别 · 批量 SRT 字幕配音",
+            chips=[
+                ("Rust", 54, "sky"),
+                ("MCP Server", 94, "pink"),
+                ("v0.1.0", 62, "lav"),
+                ("Win/Mac/Linux", 112, "sky"),
+            ],
+            ribbon_start=t["title_end"],
+            ribbon_end=t["title_mid"],
+        )
+        (OUT_DIR / f"card-mimo-voice-{mode}.svg").write_text(voice_svg, encoding="utf-8")
 
         mimo_svg = render_card(
             mode=mode,

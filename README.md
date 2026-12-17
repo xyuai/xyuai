@@ -21,11 +21,11 @@
       <img src="https://img.shields.io/badge/CodeWhale-9%20PRs%20Landed-38bdf8?style=flat-square&labelColor=f5f3ff" alt="CodeWhale 9 PRs Landed" />
     </picture>
   </a>
-  <a href="https://github.com/xyuai/XiaomiMiMo-TUI/releases">
+  <a href="https://github.com/xyuai/mimo-voice/releases">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/v/release/xyuai/XiaomiMiMo-TUI?style=flat-square&label=XiaomiMiMo-TUI&color=a78bfa&labelColor=241e3c" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/v/release/xyuai/XiaomiMiMo-TUI?style=flat-square&label=XiaomiMiMo-TUI&color=a78bfa&labelColor=f5f3ff" />
-      <img src="https://img.shields.io/github/v/release/xyuai/XiaomiMiMo-TUI?style=flat-square&label=XiaomiMiMo-TUI&color=a78bfa&labelColor=f5f3ff" alt="XiaomiMiMo-TUI Release" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/v/release/xyuai/mimo-voice?style=flat-square&label=mimo-voice&color=a78bfa&labelColor=241e3c" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/v/release/xyuai/mimo-voice?style=flat-square&label=mimo-voice&color=a78bfa&labelColor=f5f3ff" />
+      <img src="https://img.shields.io/github/v/release/xyuai/mimo-voice?style=flat-square&label=mimo-voice&color=a78bfa&labelColor=f5f3ff" alt="mimo-voice Release" />
     </picture>
   </a>
   <a href="mailto:ximu2020@gmail.com">
@@ -40,6 +40,13 @@
 ### ✦ Featured Projects & Open-Source Work · 代表项目与开源贡献
 
 <p align="center">
+  <a href="https://github.com/xyuai/mimo-voice">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-mimo-voice-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-mimo-voice-light.svg" />
+      <img src="./assets/card-mimo-voice-light.svg" width="49%" alt="xyuai/mimo-voice" />
+    </picture>
+  </a>
   <a href="https://github.com/codewhale-hq/Codewhale/commit/f884ceb6a">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-codewhale-dark.svg" />
@@ -47,13 +54,10 @@
       <img src="./assets/card-codewhale-light.svg" width="49%" alt="codewhale-hq/Codewhale Contributions" />
     </picture>
   </a>
-  <a href="https://github.com/xyuai/XiaomiMiMo-TUI">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-mimo-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-mimo-light.svg" />
-      <img src="./assets/card-mimo-light.svg" width="49%" alt="xyuai/XiaomiMiMo-TUI" />
-    </picture>
-  </a>
+</p>
+
+<p align="center">
+  <sub>Also built: <a href="https://github.com/xyuai/XiaomiMiMo-TUI"><b>xyuai/XiaomiMiMo-TUI</b></a> — Chinese-first Rust terminal TUI/CLI client for Xiaomi MiMo (17 releases, v0.7.0)</sub>
 </p>
 
 ### ✦ CodeWhale Landed Contributions · 开源合入记录

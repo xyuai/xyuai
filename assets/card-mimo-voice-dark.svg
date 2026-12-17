@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 192" width="432" height="192" role="img" aria-label="xyuai / mimo-voice">
+  <defs>
+    <linearGradient id="cbg-voice-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1730"/>
+      <stop offset="100%" stop-color="#131C30"/>
+    </linearGradient>
+    <linearGradient id="cbd-voice-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#753A66"/>
+      <stop offset="100%" stop-color="#27648A"/>
+    </linearGradient>
+    <linearGradient id="rib-voice-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#C4A8FF"/>
+    </linearGradient>
+    <radialGradient id="cglow-voice-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C4A8FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#C4A8FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cclip-voice-dark">
+      <rect x="1" y="1" width="430" height="190" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cclip-voice-dark)">
+    <rect x="1" y="1" width="430" height="190" rx="16" fill="url(#cbg-voice-dark)"/>
+    <circle cx="388" cy="172" r="115" fill="url(#cglow-voice-dark)"/>
+    <rect x="0" y="0" width="432" height="3.5" fill="url(#rib-voice-dark)"/>
+    <path d="M 404 151 Q 404.784 157.216 411 158 Q 404.784 158.784 404 165 Q 403.216 158.784 397 158 Q 403.216 157.216 404 151 Z" fill="#67E8F9"/>
+    <path d="M 389 166 Q 389.448 169.552 393 170 Q 389.448 170.448 389 174 Q 388.552 170.448 385 170 Q 388.552 169.552 389 166 Z" fill="#FF8DC7"/>
+  </g>
+  <rect x="1" y="1" width="430" height="190" rx="16" fill="none" stroke="url(#cbd-voice-dark)" stroke-width="1.3"/>
+
+  <g><rect x="22" y="22" width="186" height="23" rx="11.5" fill="#132E45" stroke="#24577A" stroke-width="1"/><text x="115.0" y="37.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#7CE7FC">✦ ACTIVE PROJECT · 最新原创</text></g>
+  <g><rect x="328" y="22" width="82" height="23" rx="11.5" fill="#271F45" stroke="#4E3F82" stroke-width="1"/><text x="369.0" y="37.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#C9B8FF">CLI + MCP</text></g>
+
+  <text x="22" y="79" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#F6F1FC">xyuai / mimo-voice</text>
+  <text x="22" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="500" fill="#C9C0DF">Rust single-binary CLI &amp; stdio MCP server for MiMo-V2.5 Audio</text>
+  <text x="22" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.8" font-weight="400" fill="#9289B0">TTS 合成 · 声音设计 &amp; 克隆 · ASR 识别 · 批量 SRT 字幕配音</text>
+
+  <g><rect x="22" y="146" width="54" height="24" rx="12.0" fill="#132E45" stroke="#24577A" stroke-width="1"/><text x="49.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#7CE7FC">Rust</text></g>
+  <g><rect x="84" y="146" width="94" height="24" rx="12.0" fill="#371D35" stroke="#6B3460" stroke-width="1"/><text x="131.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#FF98CE">MCP Server</text></g>
+  <g><rect x="186" y="146" width="62" height="24" rx="12.0" fill="#271F45" stroke="#4E3F82" stroke-width="1"/><text x="217.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#C9B8FF">v0.1.0</text></g>
+  <g><rect x="256" y="146" width="112" height="24" rx="12.0" fill="#132E45" stroke="#24577A" stroke-width="1"/><text x="312.0" y="161.7" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#7CE7FC">Win/Mac/Linux</text></g>
+</svg>
