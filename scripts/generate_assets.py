@@ -436,9 +436,9 @@ def main() -> None:
             desc_zh="SRT 时间轴混音拼轨 · 流式管道 · 沙箱 MCP · TTS / 克隆 / ASR",
             chips=[
                 ("Rust 1.88+", 78, "sky"),
-                ("SRT Mix", 70, "pink"),
+                ("Glama A", 70, "pink"),
                 ("MCP Server", 90, "lav"),
-                ("v0.2.1", 60, "sky"),
+                ("v0.2.2", 60, "sky"),
             ],
             ribbon_start=t["title_end"],
             ribbon_end=t["title_mid"],

@@ -24,6 +24,9 @@
   <a href="https://github.com/xyuai/mimo-voice/actions/workflows/ci.yml">
     <img src="https://github.com/xyuai/mimo-voice/actions/workflows/ci.yml/badge.svg" alt="mimo-voice CI" />
   </a>
+  <a href="https://glama.ai/mcp/servers/xyuai/mimo-voice">
+    <img src="https://glama.ai/mcp/servers/xyuai/mimo-voice/badges/score.svg" alt="xyuai/mimo-voice Glama MCP Score" />
+  </a>
   <a href="mailto:ximu2020@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-ximu2020%40gmail.com-ec4899?style=flat-square&labelColor=241e3c&logo=gmail&logoColor=ff8dc7" />
